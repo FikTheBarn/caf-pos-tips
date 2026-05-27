@@ -1,0 +1,19 @@
+
+api_version = "2025-07"
+
+[[extensions]]
+type = "ui_extension"
+name = "grid-pos-tips"
+uid = "a9b988eb-fcdf-f5a7-0bf1-d97c7eb79ccb73ec54c7"
+handle = "grid-pos-tips"
+description = ""
+
+# module: file that contains your extension’s source code
+# target: location where your extension appears in POS
+[[extensions.targeting]]
+module = "./src/Tile.jsx"
+target = "pos.home.tile.render"
+
+[[extensions.targeting]]
+module = "./src/Modal.jsx"
+target = "pos.home.modal.render"
